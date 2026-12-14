@@ -118,7 +118,9 @@ nav a:hover{color:var(--gold)}
 .moments .n{color:var(--gold)}
 .moments .d{text-align:right;white-space:nowrap}
 @media(max-width:720px){.moments li a{grid-template-columns:40px 1fr}.moments .d{grid-column:2;text-align:left;margin-top:4px}}
-.moments-grid{gap:44px 28px}
+.ig.moments-grid{grid-template-columns:repeat(5,1fr);gap:40px 14px;width:min(1640px,calc(100vw - 56px));position:relative;left:50%;transform:translateX(-50%)}
+@media(max-width:1100px){.ig.moments-grid{grid-template-columns:repeat(3,1fr);width:100%;left:0;transform:none;gap:40px 18px}}
+@media(max-width:720px){.ig.moments-grid{grid-template-columns:1fr}}
 .mo figcaption{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px;padding:0 2px}
 .mo figcaption .n{color:var(--gold)}
 .mo-embed{min-height:520px}
